@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frijole&family=Rye&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Bubbles&family=Rye&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+<style>
+  body {
+    padding: 20px;
+    background-color: #7B542F;
+  }
+
+.hero-section {
+  position: relative;
+  background-image: url(./Pictures/Bronw\ Closet.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 90vh;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35); /* very light */
+  z-index: 1;
+}
+
+.hero-section > * {
+  position: relative;
+  z-index: 2;
+}
+
+
+.hero-title { 
+ font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  font-size: 5rem;
+  color: rgb(222, 198, 77);
+  margin:0;
+  padding: 0px;;
+  border-radius: 10px;
+}
+
+.sub-hero {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800; /* Bold */
+  font-optical-sizing: auto;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  font-style: normal;
+  font-size: 1.5rem;
+  font-style: normal;
+  color:  rgb(255, 255, 255);
+  margin-bottom: 1rem;
+}
+
+.motto {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  color:  rgb(255, 255, 255);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  margin-bottom: 3rem;
+}
+
+.logo {
+  height: 100px;
+  width: auto;
+  margin-right: 30px;
+  padding: 0 0 10px 5PX;
+  transition: transform 0.3s ease;
+}
+
+.text-center {
+  text-align: center;
+  font-size: 2rem;
+}
+
+
+
+h2 {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  
+  font-size: 3rem;
+  color:  rgb(218, 214, 36);
+  margin:0;
+  padding: 0px;;
+  border-radius: 10px;
+}
+
+.services h3 {
+  font-family: "Libre Baskerville", serif;
+  font-size: 4rem;
+  font-weight: 800;
+  font-style: normal;
+  
+  font-stretch: expanded;
+  color: rgb(222, 209, 33);
+  padding: 3%; 
+}
+
+.lead  {
+  font-size: 1.5rem;
+  color: rgb(255, 255, 255) ;
+  ;
+}
+
+    nav.navbar {
+      background-color: rgba(58, 53, 53, 0.6);
+      margin:0px 10px;
+      padding:0px;
+    }
+
+    #navbarSupportedContent a {
+      color: rgb(214, 154, 36);
+      font-family: "Libre Baskerville", serif;
+      font-optical-sizing: auto;
+      font-weight: 800;
+      font-style: normal;
+      font-size: 22px;
+      margin-right: 15px;
+      transition: .3s;    
+    }
+
+    #navbarSupportedContent a:hover
+     {
+      color:   #ffdd01;
+    }
+    .email {
+      color:rgb(214, 154, 36);
+      font-family: "Rye", serif;
+      font-size: 18px;
+      font-weight: 500;
+      margin-right: 15px;
+      transition: .3s;
+    }
+
+   .featurette-image {
+  border-radius: 4px;
+  opacity: 1;
+  transform: scale(1);
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.featurette-image:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+
+.dropdown-menu {
+  background-color: rgba(108, 74, 42, 0.8);
+}
+
+.dropdown-item {
+  color: rgb(214, 154, 36);
+}
+
+.dropdown-item:hover {
+  background-color: rgba(108, 74, 42, 0.9); /* your color */
+  color: #ffdd01;
+}
+
+.slide-show h2 {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  
+  font-size: 4rem;
+  color:  rgb(221, 224, 38);
+  margin:0;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+ footer {
+      background-color: rgba(58, 53, 53, 0.6);
+      color:  rgb(214, 154, 36);
+      text-align: center;
+      padding: 15px 0px;
+      margin: 0px 30px;
+      margin-top: 110px;
+    }
+
+    .float-end {
+      padding-right: 25px;
+    }
+
+
+
+
+/* iPhone 14 (max-width: 430px) */
+@media (max-width: 430px) {
+
+.hero-section {
+    min-height: 50vh;
+    
+}
+  .hero-title {
+    font-size: 2.7rem;
+    padding-top: 30px;
+  }
+  
+  .sub-hero {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700; /* Bold */
+    font-size: 1rem; 
+    padding-top: 10px;
+    
+}
+    .motto {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300; 
+    padding-top: 0.5rem;
+  }
+
+  .slide-show h2 {
+    font-size: 1.7rem;
+    padding: 10px;
+  }
+
+  .btn {
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 5px auto;
+    
+  }
+
+  .services h3 {
+    font-size: 2.6rem;
+  }
+
+h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    padding-bottom: 20px;
+  }
+  .lead  {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+}
+
+
+/* iPad Pro (width ~1024px) */
+@media (min-width: 768px) and (max-width: 1024px) 
+
+{
+  .hero-title {
+    font-size: 5.5rem;
+    
+  }
+  .sub-hero {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700; /* Bold */
+    font-size: 2rem; 
+    padding-top: 25px;
+  }
+    
+  .motto {
+    
+    font-size: rem;  
+  }
+
+  .services h3 {
+    font-size: 4rem;
+  }
+
+h2 {
+    font-size: 1.5rem;
+    text-align: center;
+    padding-bottom: 20px;
+  }
+  .lead  {
+    font-size: rem;
+    text-align: center;
+  }
+
+  
+  }
+
+/* Large screens */
+@media (min-width: 1200px) {
+
+
+
+}
+  
+
+
+
+</style>
+
+</head>
+<body>
+
+
+
+ <div class="container-one ">
+<nav class="navbar navbar-expand-lg py-0">
+  <div class="container-fluid  ">
+    <a class="navbar-brand" href="https://www.facebook.com/mateo.rojas.117055/"> <img class="logo" 
+      src="./Pictures/Mateo New Chat GPT Logo.png" alt="" height="90">
+</a>
+    
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item ">
+          <a class="nav-link" href="./index.html">Inicio</a>
+        </li>  
+        <li class="nav-item">
+              <a class="nav-link" href="./about.html">Acerca</a>
+            </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./gallery.html">Galeria</a>
+        </li>
+      
+        
+            <li class="nav-item">
+              <a class="nav-link" href="https://www.facebook.com/mateo.rojas.117055/">Facebook</a>
+            </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Carpinteria en:
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./Pictures/Bano Aluminio.webp"> <alt="">Aluminio</a></li>
+            <li><a class="dropdown-item" href="./Pictures/Front Double Clear Window.webp">Vidrios</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="./Pictures/Front Light Brown Pic .webp">Madera</a></li>
+            <li><a class="dropdown-item" href="./Pictures/Mechanic Tool Cabinet.webp">Melamilico</a></li>
+          </ul>
+          </li>
+        </li>
+      </ul> 
+      <div class="email">
+        <a href="mailto:mateo1914rojas@gmail.com">📩 Enviame un Email</a>
+        </div>
+</div>
+</div>
+  </nav>
+</div>
+
+
+   
+<div class="container-fluid ">
+  <div class="hero-section ">
+    <div class="content px-4 pb-5">
+      <h1 class="hero-title">  CARPINTERIA & MUEBLERIA: "ROJAS"</h1>
+      <h2 class="sub-hero pb-1"> CARPINTERIA EN ALUMINIO, VIDRIOS,<br> MELAMINICO y GLASS ALUMINIO"</h2>
+      
+    </div>
+    
+      <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+        <a class="btn btn-warning btn-lg px-4 gap-3 px-5 mx-2 fs-4"  fdprocessedid="exgfe8" href="https://www.facebook.com/mateo.rojas.117055/">Contacto</a>
+        <a class="btn btn-light btn-lg px-4 gap-3 px-5 mx-2 fs-4" fdprocessedid="exgfe8" href="./gallery.html">Galeria</a>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<hr>
+
+<div class="services">
+  <h3 class="text-center">Nuestros Servicios</h3>
+</div>
+
+<div class="container mb-5">
+  <div class="row featurette ">
+      <div class="col-md-7 mt-4">
+        <h2 class="featurette-heading mb-2">Carpinteria En Madera </h2>
+        <p class="lead">Transformo la madera en piezas funcionales y estéticas, creando muebles a medida, puertas, estanterías, revestimientos y todo tipo de estructuras personalizadas. Trabajo cada proyecto con precisión y dedicación, seleccionando materiales de calidad y aplicando técnicas artesanales para garantizar durabilidad, belleza y un acabado impecable. Mi objetivo es convertir tus ideas en soluciones únicas que embellezcan y optimicen tus espacios.</p>
+      </div>
+      <div class="col-md-5 mt-5 mb-5">
+        <img class=" bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" 
+        src="./Pictures/Bronw Closet.webp" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#eee"></rect></img>
+      </div>
+    </div>
+<hr>
+<div class="row featurette">
+      <div class="col-md-7 order-md-2  mt-5">
+        <h2 class="featurette-heading mb-2">Carpinteria En Aluminio</h2>
+        <p class="lead">Trabajo el aluminio con precisión para fabricar e instalar puertas, ventanas, barandales, fachadas, vitrinas y estructuras modernas y resistentes. Utilizo materiales de alta calidad y técnicas especializadas que garantizan durabilidad, seguridad y un acabado limpio. Cada proyecto se adapta a las necesidades del cliente, ofreciendo soluciones funcionales y estéticas que aportan estilo y eficiencia a cualquier espacio.
+</p>
+      </div>
+      <div class="col-md-5 order-md-1 mt-5 mb-5">
+        <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" 
+        src="./Pictures/Bano Aluminio.webp" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#eee"></rect></img>
+      </div>
+    </div>
+
+    <hr>
+<div class="row featurette">
+      <div class="col-md-7 mt-5">
+        <h2 class="featurette-heading mb-2">Vidrios</h2>
+        <p class="lead">Ofrezco soluciones en vidrio para todo tipo de espacios, fabricando e instalando ventanas, puertas, barandales, canceles de baño, vitrinas y divisiones modernas y seguras. Trabajo con materiales de alta calidad y cortes precisos para garantizar transparencia, resistencia y un acabado elegante. Cada proyecto se adapta a las necesidades del cliente, creando ambientes luminosos, funcionales y estéticamente armoniosos.</p>
+      </div>
+      <div class="col-md-5 mt-5 mb-5">
+        <img class=" bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" 
+        src="./Pictures/Cristal Piscina.webp" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#eee"></rect></img>
+      </div>
+    </div>
+    <hr>
+    <div class="row featurette">
+      <div class="col-md-7 order-md-2  mt-5">
+        <h2 class="featurette-heading mb-2">Melamilico</h2>
+        <p class="lead">Realizo instalaciones y acabados en Melamilico, un material versátil y moderno ideal para cocinas, closets, muebles y revestimientos decorativos. Trabajo con precisión para lograr superficies uniformes, resistentes y de apariencia elegante, adaptando cada proyecto al diseño y las necesidades del cliente. El alaminico permite crear espacios funcionales y estéticos, ofreciendo una solución duradera y de fácil mantenimiento.</p>
+      </div>
+      <div class="col-md-5 order-md-1 mt-5 mb-5">
+        <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" 
+        src="./Pictures/Kitchen top view.webp" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#eee"></rect></img>
+      </div>
+    </div>
+
+</div>
+</div>
+</div>
+<hr>
+
+
+<div class="slide-show text-center my-3">
+<h2 class="slide">Diapositivas</h2>
+</div>
+
+<div class="container text-center">
+<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+   
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-label="Slide 1" aria-current="true"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2" class=""></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3" class=""></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item carousel-item-next carousel-item-start">
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./Pictures/New hero section quality 2.webp" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#777"></rect></img>
+
+        <div class="container">
+          <div class="carousel-caption text-start">
+           
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./Pictures/Side Blue and cream kitchen.webp" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#777"></rect></img>
+
+        <div class="container">
+          <div class="carousel-caption">
+           
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item active carousel-item-start">
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./Pictures/Cabinet Behind Brickwall.jpg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#777"></rect></img>
+
+        <div class="container">
+          <div class="carousel-caption text-end">
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+
+</div>
+
+<footer class="footer">
+    <p class="float-end"><a href="#">Back to top</a></p>
+    <p>©  ROJAS, CARPINTERIA Y GLASS / ALUMINIO</a> · 
+  </footer>
+
+  
+
+</div>
+
+</body>
+</html>
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
+
+
+
+
+

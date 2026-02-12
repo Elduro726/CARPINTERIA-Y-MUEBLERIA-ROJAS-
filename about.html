@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frijole&family=Rye&display=swap" rel="stylesheet">
+<style>
+     body {
+    padding: 20px;
+    background-color: #7B542F;
+  }
+
+.hero-section {
+  position: relative;
+  background-image: url('./Pictures/ChatGPT\ New\ Hero\ Section\ Mateo.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 90vh;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35); /* very light */
+  z-index: 1;
+}
+
+.hero-section > * {
+  position: relative;
+  z-index: 2;
+}
+
+
+.hero-title { 
+ font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  font-size: 8rem;
+  color: rgb(246, 244, 242);
+  margin:0;
+  padding-top:2rem;
+  border-radius: 10px;
+}
+
+.sub-hero {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800; /* Bold */
+  font-optical-sizing: auto;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  font-style: normal;
+  font-size: 3rem;
+  font-style: normal;
+  color: rgb(222, 198, 77);
+}
+
+.motto {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  color: rgb(249, 248, 245);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  padding-top: 2rem;
+}
+
+.logo {
+    height: 100px;
+  width: auto;
+  margin-right: 30px;
+  padding: 0 0 10px 5PX;
+  transition: transform 0.3s ease;
+}
+
+
+    nav.navbar {
+      background-color: rgba(58, 53, 53, 0.6);
+      margin:0px 10px;
+      padding:0px;
+    }
+
+    #navbarSupportedContent a {
+      color:rgb(214, 154, 36);
+      font-family: "Libre Baskerville", serif;
+      font-optical-sizing: auto;
+      font-weight: 800;
+      font-style: normal;
+      font-size: 22px;
+      margin-right: 15px;
+      transition: .3s;    
+    }
+
+    #navbarSupportedContent a:hover
+     {
+      color:   #ffdd01;
+    }
+    .email {
+      color:rgb(214, 154, 36);
+      font-family: "Rye", serif;
+      font-size: 18px;
+      font-weight: 500;
+      margin-right: 15px;
+      transition: .3s;
+    }
+
+ 
+.dropdown-menu {
+  background-color: rgba(108, 74, 42, 0.8);
+}
+
+.dropdown-item {
+  color: rgb(214, 154, 36);
+}
+
+.dropdown-item:hover {
+  background-color: rgba(108, 74, 42, 0.9); /* your color */
+  color: #ffdd01;
+}
+
+iframe {
+  display: block;
+  margin: 50px auto;
+  border: 5px solid #654628;
+  border-radius: 8px;
+}
+
+
+ footer {
+      background-color: rgba(58, 53, 53, 0.6);
+      color: rgb(214, 154, 36);
+      text-align: center;
+      padding: 15px 0px;
+      margin: 0px 30px;
+      margin-top: 110px;
+    }
+
+    .float-end {
+      padding-right: 25px;
+    }
+
+
+
+
+/* iPhone 14 (max-width: 430px) */
+@media (max-width: 430px) {
+
+.hero-section {
+    min-height: 50vh;
+}
+  .hero-title {
+    font-size: 3.9rem;
+    padding-top: 30px;
+  }
+  
+.sub-hero {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700; /* Bold */
+    font-size: 1rem; 
+    padding-top: 25px ;
+}
+    .motto {
+    padding: 15px;
+    font-size: 1.2rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300; 
+    
+  }
+ .btn {width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 5px auto;
+ }
+}
+
+
+/* iPad Pro (width ~1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero-title {
+    font-size: 5rem;
+    
+  }
+  
+.sub-hero {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700; /* Bold */
+    font-size: 3rem; 
+    padding-top: 25px ;
+}
+  .motto {
+    padding-top:2rem;
+    font-size: 1.5rem;  
+  }
+
+
+}
+
+
+/* Large screens */
+@media (min-width: 1200px) {
+
+
+}
+  
+
+
+</style>
+
+</head>
+<body>
+
+
+
+ <div class="container-one ">
+<nav class="navbar navbar-expand-lg py-0">
+  <div class="container-fluid  ">
+    <a class="navbar-brand" href="https://www.facebook.com/mateo.rojas.117055/"> <img class="logo" 
+      src="./Pictures/Mateo New Chat GPT Logo.png" alt="" height="90">
+</a>
+    
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item ">
+          <a class="nav-link" href="./index.html">Inicio</a>
+        </li>  
+        <li class="nav-item">
+              <a class="nav-link" href="./about.html">Acerca</a>
+            </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./gallery.html">Galeria</a>
+        </li>
+      
+        
+            <li class="nav-item">
+              <a class="nav-link" href="https://www.facebook.com/mateo.rojas.117055/">Facebook</a>
+            </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Carpinteria en:
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./Pictures/Bano Aluminio.webp">Aluminio</a></li>
+            <li><a class="dropdown-item" href="./Pictures/Front Double Clear Window.webp">Vidrios</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="./Pictures/Front Light Brown Pic .webp">Madera</a></li>
+            <li><a class="dropdown-item" href="./Pictures/Mechanic Tool Cabinet.webp">Melamilico</a></li>
+          </ul>
+          </li>
+        </li>
+      </ul> 
+      <div class="email">
+        <a href="mailto:mateo1914rojas@gmail.com">📩 Enviame un Email</a>
+        </div>
+</div>
+</div>
+  </nav>
+</div>
+
+
+   
+<div class="container-fluid ">
+  <div class="hero-section ">
+    <div class="content px-4 pb-5">
+      <h1 class="hero-title"> ACERCA</h1>
+      <h2 class="sub-hero pb-1">CARPINTERIA Y MUEBLERIA: "ROJAS"</h2>
+      <p class="motto">Con formación en arquitectura y una trayectoria de 35 años en carpintería técnica y arquitectura técnica,<br>he dedicado mi carrera a crear soluciones duraderas, precisas y estéticamente impecables. Hace 10 años <br> nació este negocio con el compromiso de ofrecer un servicio responsable, puntual y orientado al detalle. <br>Hoy seguimos trabajando con la misma pasión, utilizando únicamente materiales de la más alta calidad <br>del mercado para garantizar resultados que superen las expectativas de nuestros clientes.</p>
+    </div>
+<div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+        <a class="btn btn-warning btn-lg px-4 gap-3 px-5 mx-2 fs-4"  fdprocessedid="exgfe8" href="https://www.facebook.com/mateo.rojas.117055/">Contacto</a>
+        <a class="btn btn-light btn-lg px-4 gap-3 px-5 mx-2 fs-4" fdprocessedid="exgfe8" href="./gallery.html">Galeria</a>
+      </div>
+  </div>
+  </div>
+
+
+<footer class="footer">
+    <p class="float-end"><a href="#">Back to top</a></p>
+    <p>©  ROJAS, CARPINTERIA Y GLASS / ALUMINIO</a> · 
+  </footer>
+
+  
+
+</div>
+</body>
+</html>
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
+
+
+
+
+

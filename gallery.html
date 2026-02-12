@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mateo Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Rubik+Bubbles&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    /* ----------- General Page Styling ----------- */
+ body {
+    
+    padding: 20px;
+    background-color: #7B542F;
+  }
+
+  .logo {
+  height: 100px;
+  width: auto;
+  margin-right: 30px;
+  padding: 0 0 10px 5PX;
+  transition: transform 0.3s ease;
+}
+
+    nav.navbar {
+      background-color: rgba(58, 53, 53, 0.6);
+      backdrop-filter: blur(5px);
+      position:relative;
+      z-index: 2;
+      margin:0px 15px;
+      padding: 0px;
+    }
+
+    #navbarSupportedContent a {
+    color: rgb(214, 154, 36);
+      font-family: "Libre Baskerville", serif;
+      font-optical-sizing: auto;
+      font-weight: 800;
+      font-style: normal;
+      font-size: 22px;
+      margin-right: 15px;
+      transition: .3s;  
+    }
+
+    #navbarSupportedContent a:hover {
+      color:  #ffdd01;
+    }
+
+    /* ----------- Gallery Section ----------- */
+
+
+.hero-title { 
+ font-family: "Libre Baskerville", serif;
+display: flex;
+  justify-content: center;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  font-size: 8rem;
+  color: rgb(246, 244, 242);
+  padding-top:2rem;
+}
+
+    .gallery {
+      width: 100%;
+      padding: 30px 5%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .gallery a {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      display: block;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery a:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    }
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden; /* crops overflow */
+}
+
+
+ .gallery a:hover img {
+      transform: scale(1.15);
+    } 
+    
+    .address {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 60px 0;
+    }
+
+    .dropdown-menu {
+  background-color: rgba(108, 74, 42, 0.8);
+}
+
+.dropdown-item {
+  color: rgb(214, 154, 36);
+}
+
+.dropdown-item:hover {
+  background-color: rgba(108, 74, 42, 0.9); /* your color */
+  color: #ffdd01;
+}
+
+
+ footer {
+      background-color: rgba(58, 53, 53, 0.6);
+      color: rgb(214, 154, 36);
+      text-align: center;
+      padding: 15px 0px;
+      margin: 0px 30px;
+      margin-top: 110px;
+    }
+
+    .float-end {
+      padding-right: 25px;
+    }
+
+
+    /* ----------- Responsive Adjustments ----------- */
+    @media (max-width: 992px) {
+
+      .hero-title {
+        font-size: 6rem;
+        padding-top: 30px;
+      }
+     
+      .gallery {
+        padding: 40px 3%;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 4rem;
+        padding-top: 30px;
+      }
+      .gallery {
+        padding: 40px 3%;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-title {
+        font-size: 4rem;
+        padding-top: 30px;
+      }
+      .gallery {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+
+    /* ----------- Map & Footer ----------- */
+   
+  </style>
+</head>
+
+<body>
+  
+
+ <div class="container-one ">
+<nav class="navbar navbar-expand-lg py-0">
+  <div class="container-fluid  ">
+    <a class="navbar-brand" href="https://www.facebook.com/mateo.rojas.117055/"> <img class="logo" 
+      src="./Pictures/Mateo New Chat GPT Logo.png" alt="" height="90">
+</a>
+    
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item ">
+          <a class="nav-link" href="./index.html">Inicio</a>
+        </li>  
+        <li class="nav-item">
+              <a class="nav-link" href="./about.html">Acerca</a>
+            </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./gallery.html">Galeria</a>
+        </li>
+      
+        
+            <li class="nav-item">
+              <a class="nav-link" href="https://www.facebook.com/mateo.rojas.117055/">Facebook</a>
+            </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Carpinteria en:
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./Pictures/Bano Aluminio.webp">Aluminio</a></li>
+            <li><a class="dropdown-item" href="./Pictures/Front Double Clear Window.webp">Vidrios</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="./Pictures/Front Light Brown Pic .webp">Madera</a></li>
+            <li><a class="dropdown-item" href="./Pictures/Mechanic Tool Cabinet.webp">Melamilico</a></li>
+          </ul>
+          </li>
+        </li>
+      </ul> 
+      <div class="email">
+        <a href="mailto:mateo1914rojas@gmail.com">📩 Enviame un Email</a>
+        </div>
+</div>
+</div>
+  </nav>
+</div>
+
+
+<div class="container">
+  <h1 class="hero-title"> GALERIA</h1>
+</div>
+
+ <div class="gallery">
+  <section class="gallery">
+    <a href="./Pictures/Bano Cristal.webp"><img src="./Pictures/Bano Cristal.webp"  alt=""></a>
+    
+    <a href="./Pictures/Bed Brown Cabinet.webp"><img src="./Pictures/Bed Brown Cabinet.webp" alt=""></a>
+    <a href="./Pictures/Bronw Closet.webp"><img src="./Pictures/Bronw Closet.webp" alt=""></a>
+    <a href="./Pictures/Brown Windows.webp"><img src="./Pictures/Brown Windows.webp" alt=""></a>
+    <a href="./Pictures/Cabinet Behind Brickwall.jpg"><img src="./Pictures/Cabinet Behind Brickwall.jpg" alt=""></a>
+    <a href="./Pictures/Caulking Big Window.webp"><img src="./Pictures/Caulking Big Window.webp" alt=""></a>
+    <a href="./Pictures/Cristal Piscina.webp"><img src="./Pictures/Cristal Piscina.webp" alt=""></a>
+    <a href="./Pictures/Front Blue Kitchen.webp"><img src="./Pictures/Front Blue Kitchen.webp" alt=""></a>
+    
+    <a href="./Pictures/Front Brown Cine cabinet.webp"><img src="./Pictures/Front Brown Cine cabinet.webp" alt=""></a>
+   
+    <a href="./Pictures/Kitchen top view.webp"><img src="./Pictures/Kitchen top view.webp" alt=""></a>
+    <a href="./Pictures/Mechanic Tool Cabinet.webp"><img src="./Pictures/Mechanic Tool Cabinet.webp" alt=""></a>
+    <a href="./Pictures/Side Blue and cream kitchen.webp"><img src="./Pictures/Side Blue and cream kitchen.webp" alt=""></a>
+    <a href="./Pictures/Sliding Clear door.webp"><img src="./Pictures/Sliding Clear door.webp" alt=""></a>
+    <a href="./Pictures/Bathroom tub with decoration.webp"><img src="./Pictures/Bathroom tub with decoration.webp" alt=""></a>
+    <a href="./Pictures/Front Light Brown Pic .webp"><img src="./Pictures/Front Light Brown Pic .webp" alt=""></a>
+
+    <a href="./Pictures/Front Brown Close up pic.webp"><img src="./Pictures/Front Brown Close up pic.webp" alt=""></a>
+<a href="./Pictures/Bathroom Sliding Door .webp"><img src="./Pictures/Bathroom Sliding Door .webp" alt=""></a>
+    <a href="./Pictures/Front Double Clear Window.webp"><img src="./Pictures/Front Double Clear Window.webp" alt=""></a>
+    <a href="./Pictures/WhatsApp Image 2025-12-23 at 5.51.35 AM.webp"><img src="./Pictures/WhatsApp Image 2025-12-23 at 5.51.35 AM.webp" alt=""></a> 
+    <a href="./Pictures/WhatsApp Image 2025-12-23 at 5.51.37 AM.webp"><img src="./Pictures/WhatsApp Image 2025-12-23 at 5.51.37 AM.webp" alt=""></a>
+    <a href="./Pictures/Other Clear Bathroom with decoration.webp"><img src="./Pictures/Other Clear Bathroom with decoration.webp" alt=""></a>
+
+ <a href="./Pictures/Front Silver Door.webp"><img src="./Pictures/Front Silver Door.webp" alt=""></a>
+    <a href="./Pictures/Front Silver Kitchen.webp"><img src="./Pictures/Front Silver Kitchen.webp" alt=""></a>
+    <a href="./Pictures/Front Silver Cabinet.webp"><img src="./Pictures/Front Silver Cabinet.webp" alt=""></a>
+</section>
+
+
+
+
+</section>
+</div>
+
+ 
+
+<footer class="footer">
+    <p class="float-end"><a href="#">Back to top</a></p>
+    <p>©  ROJAS, CARPINTERIA Y GLASS / ALUMINIO</a> · 
+  </footer>
+
+  
+
+
+
+
+
+
+  <!-- Bootstrap JS and Popper (for dropdowns and toggler) -->
+
+</body>
+
+</html>
+
+
+
